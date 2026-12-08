@@ -177,7 +177,7 @@ h1 .teal{color:var(--teal)}
   .sub br{display:none}
 
   .actions{position:static;width:auto;height:auto;display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-  .btn{position:static;width:auto !important;right:auto;height:46px;padding:0 18px;font-size:14.5px}
+  .actions .btn,.btn.primary,.btn.ghost{position:static;width:auto;right:auto;top:auto;height:46px;padding:0 18px;font-size:14.5px}
   .micro{position:static;right:auto;top:auto;font-size:12px;margin:12px 0 0}
 
   .arch{display:none}
